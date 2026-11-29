@@ -1,115 +1,52 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Amal Hareendran — Global Mobility and Immigration Operations professional offering independent operational support and consulting.">
-<title>Amal Hareendran | Global Mobility & Immigration</title>
-<style>
-:root{--navy:#101d33;--navy2:#172943;--ink:#182437;--muted:#66758a;--gold:#c9a96e;--paper:#f6f7f9;--line:#e4e8ee;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--white);line-height:1.65}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
-header{position:sticky;top:0;z-index:10;background:rgba(16,29,51,.96);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:750;letter-spacing:.02em}.brand span{color:var(--gold)}nav{display:flex;gap:25px;font-size:13px;color:#d7deea}nav a:hover{color:var(--gold)}
-.hero{background:radial-gradient(circle at 80% 15%,#294361 0,transparent 32%),linear-gradient(125deg,var(--navy),#142a46);color:#fff;padding:100px 0 94px;overflow:hidden;position:relative}
-.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:55px;align-items:center}.eyebrow{color:var(--gold);font-size:12px;font-weight:750;letter-spacing:.19em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.08;letter-spacing:-.045em;margin:18px 0 22px;max-width:760px}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{font-size:17px;color:#d6deea;max-width:650px;margin:0 0 30px}.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:5px;font-size:13px;font-weight:750;letter-spacing:.02em}.primary{background:var(--gold);color:#172238}.secondary{border:1px solid #8290a3;color:#fff}.hero-card{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);border-radius:12px;padding:28px;box-shadow:0 20px 60px #08142655}.hero-card .big{font-size:46px;color:var(--gold);font-weight:800;line-height:1}.hero-card h3{margin:13px 0 8px;font-size:18px}.hero-card p{font-size:13px;margin:0;color:#c8d2e0}.mini-line{height:1px;background:#ffffff2b;margin:22px 0}.tags{display:flex;gap:8px;flex-wrap:wrap}.tag{font-size:11px;padding:6px 9px;border:1px solid #ffffff35;border-radius:30px;color:#e4eaf2}
-section{padding:82px 0}.section-head{max-width:690px;margin-bottom:38px}.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#9a7842;font-weight:800}.section-head h2{font-size:clamp(29px,4vw,42px);line-height:1.15;letter-spacing:-.035em;margin:10px 0 13px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
-.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}.statement{background:var(--paper);padding:30px;border-left:3px solid var(--gold);font-size:20px;line-height:1.5;color:var(--navy);font-weight:650}.copy p{color:var(--muted);margin-top:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.stat{border-top:1px solid var(--line);padding-top:13px}.stat strong{display:block;font-size:21px;color:var(--navy)}.stat span{font-size:11px;color:var(--muted)}
-.soft{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);padding:25px;border-radius:9px;min-height:205px}.icon{width:38px;height:38px;border-radius:9px;background:#f4eddf;color:#8d6a35;display:grid;place-items:center;font-weight:800;margin-bottom:18px}.card h3{font-size:17px;margin:0 0 9px;color:var(--navy)}.card p{font-size:13px;color:var(--muted);margin:0}
-.expertise{display:grid;grid-template-columns:1fr 1fr;gap:18px}.expert{border:1px solid var(--line);border-radius:8px;padding:22px}.expert h3{margin:0 0 12px;color:var(--navy);font-size:16px}.expert ul{padding-left:18px;margin:0;color:var(--muted);font-size:13px}.expert li{margin:6px 0}
-.project{display:grid;grid-template-columns:.4fr 1.6fr;gap:28px;padding:28px 0;border-top:1px solid var(--line)}.project:last-child{border-bottom:1px solid var(--line)}.project-label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9a7842;font-weight:800}.project h3{margin:0 0 8px;color:var(--navy);font-size:20px}.project p{margin:0;color:var(--muted);font-size:14px}
-.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:22px 18px;border-top:2px solid var(--gold);background:#fff}.step b{font-size:12px;color:#a07c42}.step h3{font-size:15px;color:var(--navy);margin:9px 0 6px}.step p{font-size:12px;color:var(--muted);margin:0}
-.notice{font-size:12px;color:#657286;background:#f3f5f8;border:1px solid var(--line);border-radius:8px;padding:18px 20px}
-.contact{background:var(--navy);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#c5cfdd}.contact-grid{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}.contact .btn{white-space:nowrap}
-footer{background:#0b1525;color:#aeb9c8;padding:22px 0;font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:800px){nav{display:none}.hero{padding:72px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:440px}.cards{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr}.project{grid-template-columns:1fr;gap:8px}}
-@media(max-width:540px){.wrap{width:min(100% - 32px,1120px)}section{padding:62px 0}.cards,.expertise,.stats,.process{grid-template-columns:1fr}.hero h1{font-size:43px}.hero p{font-size:15px}.project{padding:22px 0}}
-</style>
-</head>
-<body>
-<header><div class="wrap nav"><a class="brand" href="#home">AMAL <span>HAREENDRAN</span></a><nav><a href="#about">About</a><a href="#services">Services</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#contact">Contact</a></nav></div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid"><div>
-<div class="eyebrow">Global Mobility · Immigration Operations</div>
-<h1>Making global movement <em>clearer,</em> more coordinated and compliant.</h1>
-<p>I’m Amal Hareendran, a Global Mobility and Immigration professional offering structured operational support in mobility coordination, immigration case administration and cross-border workforce processes.</p>
-<div class="actions">
-    <a class="btn primary" href="#contact">Discuss a project</a>
-    <a class="btn secondary" href="Amal_Hareendran_Resume.pdf" target="_blank">Download Resume</a>
-</div>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
 
-<aside class="hero-card">
-    <div class="big">10+</div>
-    <h3>Regional mobility exposure</h3>
+    <div>
+      <div class="eyebrow">Global Mobility · Immigration Operations</div>
 
-<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">About me</div><h2>Operational insight for a globally connected workforce.</h2></div><div class="about-grid"><div class="statement">Bringing people, processes and stakeholders together to support compliant, well-coordinated international mobility.</div><div class="copy"><p>My career combines a technical education in Mechanical Engineering with hands-on experience in client service, employment-based U.S. immigration and global mobility operations.</p><p>At IBS Software, I manage global mobility and immigration programs supporting 150+ international assignments annually across 10+ regions. Previously at Fragomen, I drafted and reviewed U.S. nonimmigrant petitions and supported the full PERM lifecycle. My earlier client-service experience at Sutherland strengthened my communication, problem-solving and stakeholder-management skills. I work closely with employees, internal teams, immigration counsel and external vendors to keep cases organised and moving forward.</p><p>Through this portfolio, I am interested in appropriately scoped independent projects where my operational experience can support global mobility and immigration teams. Any engagement would be subject to applicable law, confidentiality obligations, employer policies and conflict-of-interest requirements.</p><div class="stats"><div class="stat"><strong>150+</strong><span>International assignments supported annually</span></div><div class="stat"><strong>10+</strong><span>Regions supported</span></div><div class="stat"><strong>97%+</strong><span>U.S. petition approval success rate (resume-reported)</span></div></div></div></div></div></section>
+      <h1>
+        Making global movement <em>clearer,</em>
+        more coordinated and compliant.
+      </h1>
 
-<section class="soft" id="services"><div class="wrap"><div class="section-head"><div class="kicker">How I can support</div><h2>Practical support across the mobility lifecycle.</h2><p>Engagement scope can be tailored to your internal processes, business requirements and the guidance of your appointed immigration counsel.</p></div><div class="cards">
-<div class="card"><div class="icon">01</div><h3>Immigration Operations Support</h3><p>Case tracking, document coordination, checklist management and process follow-ups for employment-based immigration workflows.</p></div>
-<div class="card"><div class="icon">02</div><h3>Global Mobility Coordination</h3><p>Support for international assignments, employee movement planning, stakeholder alignment and mobility process administration.</p></div>
-<div class="card"><div class="icon">03</div><h3>Documentation & Case Readiness</h3><p>Organising supporting documents, reviewing information for completeness and coordinating inputs for attorney-led case preparation.</p></div>
-<div class="card"><div class="icon">04</div><h3>Compliance & Process Tracking</h3><p>Structured trackers, milestone monitoring, deadline visibility and operational documentation to support compliant processes.</p></div>
-<div class="card"><div class="icon">05</div><h3>Stakeholder & Vendor Coordination</h3><p>Acting as an operational link between employees, HR, business teams, immigration counsel and service providers.</p></div>
-<div class="card"><div class="icon">06</div><h3>Workflow Improvement</h3><p>Identifying process gaps and improving repeatable workflows, communication templates and case administration practices.</p></div>
-</div></div></section>
+      <p>
+        I’m Amal Hareendran, a Global Mobility and Immigration professional
+        offering structured operational support in mobility coordination,
+        immigration case administration and cross-border workforce processes.
+      </p>
 
-<section id="impact"><div class="wrap"><div class="section-head"><div class="kicker">Impact & achievements</div><h2>Results backed by process discipline.</h2><p>Performance metrics below are taken from my resume and reflect reported outcomes in my professional roles.</p></div><div class="cards">
-<div class="card"><div class="icon">97%+</div><h3>U.S. petition approval success</h3><p>Reported success rate supported by documentation review, compliance validation and proactive case management.</p></div>
-<div class="card"><div class="icon">−25%</div><h3>Visa processing turnaround</h3><p>Reduced average processing turnaround through streamlined coordination with attorneys, vendors and internal stakeholders.</p></div>
-<div class="card"><div class="icon">200+</div><h3>Mobility requests reviewed</h3><p>Reviewed and approved requests based on project requirements, business priorities and compliance standards.</p></div>
-<div class="card"><div class="icon">100+</div><h3>Petitions drafted & reviewed</h3><p>Prepared and reviewed nonimmigrant petitions across H-1B, H-1B1 and L-1 categories at Fragomen.</p></div>
-<div class="card"><div class="icon">30%</div><h3>Workflow efficiency improvement</h3><p>Contributed to ServiceNow automation that improved workflow efficiency and reduced average turnaround by two days.</p></div>
-<div class="card"><div class="icon">−50%</div><h3>Errors reduced</h3><p>Introduced compliance checkpoints to reduce errors and strengthen audit-readiness.</p></div>
-</div></div></section>
+      <div class="actions">
+        <a class="btn primary" href="#contact">
+          Discuss a project
+        </a>
 
-<section id="expertise"><div class="wrap"><div class="section-head"><div class="kicker">Areas of experience</div><h2>Immigration knowledge meets mobility execution.</h2></div><div class="expertise">
-<div class="expert"><h3>U.S. employment-based immigration</h3><ul><li>H-1B, H-1B1 and L-1 petition drafting/review</li><li>PERM: PWR, recruitment and ETA 9089</li><li>B1/B2 and H-4 lifecycle coordination</li><li>USCIS and DOL compliance</li><li>Documentation review and case readiness</li></ul></div>
-<div class="expert"><h3>Global mobility operations</h3><ul><li>150+ assignments supported annually</li><li>10+ regions supported</li><li>Onsite deployment requirement review</li><li>Assignment cost estimates and budget coordination</li><li>Vendor invoice validation and stakeholder guidance</li></ul></div>
-<div class="expert"><h3>Operational delivery</h3><ul><li>End-to-end case workflow coordination</li><li>Document collection and quality checks</li><li>Escalation and deadline tracking</li><li>Process documentation and reporting</li></ul></div>
-<div class="expert"><h3>Professional strengths</h3><ul><li>Cross-functional stakeholder management</li><li>Client service and problem-solving</li><li>Attention to detail and confidentiality</li><li>Clear written communication</li><li>Continuous process improvement</li></ul></div>
-</div></div></section>
+        <a class="btn secondary"
+           href="Amal_Hareendran_Resume.pdf"
+           target="_blank">
+          Download Resume
+        </a>
+      </div>
+    </div>
 
-<section class="soft" id="tools"><div class="wrap"><div class="section-head"><div class="kicker">Tools & foundations</div><h2>Systems, skills and education.</h2></div><div class="cards">
-<div class="card"><div class="icon">TOOLS</div><h3>Platforms</h3><p>ServiceNow · SAP Concur · Microsoft Excel (PivotTables, VLOOKUP) · Microsoft Visio · CRM systems</p></div>
-<div class="card"><div class="icon">B.Tech</div><h3>Education</h3><p>B.Tech in Mechanical Engineering, Sree Buddha College of Engineering (NBA Accredited), 2021</p></div>
-<div class="card"><div class="icon">LANG</div><h3>Languages</h3><p>English (Fluent) · Malayalam (Native)</p></div>
-</div></div></section>
+    <aside class="hero-card">
+      <div class="big">10+</div>
+      <h3>Regional mobility exposure</h3>
 
-<section id="experience"><div class="wrap"><div class="section-head"><div class="kicker">Career journey</div><h2>Experience across mobility, immigration and client operations.</h2></div>
-<div class="project"><div class="project-label">Mar 2026 – Present</div><div><h3>Senior Executive HR – Global Mobility · IBS Software Services</h3><p>Manage 150+ international employee assignments annually across 10+ regions; coordinate H-1B, L-1, B1/B2 and H-4 visa lifecycle activities; review mobility requests and assignment cost estimates; partner with immigration attorneys, vendors, HR, Payroll and Legal stakeholders; and support compliance, employee experience and process improvement.</p></div></div>
-<div class="project"><div class="project-label">Jun 2024 – Mar 2026</div><div><h3>Business Analyst – Immigration · Fragomen LLP</h3><p>Drafted and reviewed 100+ H-1B, H-1B1 and L-1 petitions; supported the PERM lifecycle, including PWR, recruitment and ETA 9089 filings; contributed to ServiceNow workflow automation, compliance checkpoints, reporting and analyst mentoring.</p></div></div>
-<div class="project"><div class="project-label">Feb 2022 – May 2024</div><div><h3>Retention Specialist · Sutherland Global Services</h3><p>Resolved customer issues, supported retention and loyalty initiatives, maintained CRM records and prepared customer behaviour reports, building a strong foundation in client service and stakeholder communication.</p></div></div>
-</div></section>
+      <p>
+        Managed mobility and immigration operations supporting
+        150+ international assignments annually across 10+ regions,
+        including U.S. immigration.
+      </p>
 
-<section class="soft" id="work"><div class="wrap"><div class="section-head"><div class="kicker">Selected experience</div><h2>Work shaped by coordination, scale and attention to detail.</h2><p>Examples describe professional contributions using resume-supported information and without disclosing confidential client, employee or case details.</p></div>
-<div class="project"><div class="project-label">IBS · Mobility operations</div><div><h3>Managing 150+ international assignments annually</h3><p>Manage end-to-end global mobility and immigration programs across 10+ regions. Coordinate visa lifecycle activities, assignment requirements, vendors, counsel, costs and stakeholders while monitoring country-specific immigration and employment compliance.</p></div></div>
-<div class="project"><div class="project-label">Fragomen · U.S. immigration</div><div><h3>Petition drafting and PERM lifecycle support</h3><p>Drafted and reviewed 100+ nonimmigrant visa petitions across H-1B, H-1B1 and L-1. Supported the PERM lifecycle, including prevailing wage requests, recruitment and ETA 9089 filings, with compliance-focused documentation practices.</p></div></div>
-<div class="project"><div class="project-label">Fragomen · Process improvement</div><div><h3>Automation and compliance checkpoints</h3><p>Contributed to ServiceNow workflow automation improving efficiency by 30% and reducing average turnaround by two days. Implemented compliance checkpoints associated with a 50% reduction in errors and improved audit-readiness.</p></div></div>
-<div class="project"><div class="project-label">Sutherland · Client service</div><div><h3>Customer retention and service delivery</h3><p>Resolved complex customer issues, achieved 85% first-call resolution and contributed to a 25% increase in customer retention through personalised service strategies and accurate CRM follow-up.</p></div></div>
-</div></section>
+      <div class="mini-line"></div>
 
-<section><div class="wrap"><div class="section-head"><div class="kicker">Career journey</div><h2>Experience across mobility, immigration and client service.</h2></div>
-<div class="project"><div class="project-label">March 2026 – Present</div><div><h3>Senior Executive HR – Global Mobility · IBS Software Services</h3><p>Kochi, India. Global mobility and immigration programs; assignment coordination; visa lifecycle management; compliance; counsel/vendor coordination; mobility cost review; stakeholder support.</p></div></div>
-<div class="project"><div class="project-label">June 2024 – March 2026</div><div><h3>Business Analyst – Immigration · Fragomen LLP</h3><p>Kochi, India. U.S. nonimmigrant petition drafting and review, PERM process support, compliance controls, workflow automation, reporting and analyst mentoring.</p></div></div>
-<div class="project"><div class="project-label">February 2022 – May 2024</div><div><h3>Retention Specialist · Sutherland Global Services</h3><p>Kochi, India. Customer issue resolution, retention strategies, CRM management and service reporting.</p></div></div>
-</div></section>
+      <div class="tags">
+        <span class="tag">U.S. Immigration</span>
+        <span class="tag">Global Mobility</span>
+        <span class="tag">Compliance</span>
+        <span class="tag">Case Coordination</span>
+      </div>
+    </aside>
 
-<section class="soft" id="credentials"><div class="wrap"><div class="section-head"><div class="kicker">Background & tools</div><h2>Education, systems and working knowledge.</h2></div><div class="expertise">
-<div class="expert"><h3>Immigration & business skills</h3><ul><li>H-1B, H-1B1 and L-1 petition drafting</li><li>PERM: PWR, recruitment and ETA 9089</li><li>USCIS and DOL compliance</li><li>Case lifecycle management, SLA monitoring and reporting</li><li>Vendor management and Payroll / Legal coordination</li></ul></div>
-<div class="expert"><h3>Tools & platforms</h3><ul><li>SAP Concur</li><li>ServiceNow</li><li>Microsoft Excel: PivotTables and VLOOKUP</li><li>Microsoft Visio and CRM systems</li></ul></div>
-<div class="expert"><h3>Education</h3><ul><li>B.Tech, Mechanical Engineering — Sree Buddha College of Engineering, 2021</li><li>Higher Secondary (CBSE) — Sree Narayana Central School, 2017</li><li>Secondary (ICSE) — Bishop Moore Vidyapith, 2015</li></ul></div>
-<div class="expert"><h3>Languages</h3><ul><li>English — Fluent</li><li>Malayalam — Native</li></ul></div>
-</div></div></section>
-
-<section><div class="wrap"><div class="section-head"><div class="kicker">Engagement approach</div><h2>Clear scope. Careful coordination. Reliable follow-through.</h2></div><div class="process">
-<div class="step"><b>STEP 01</b><h3>Understand</h3><p>Discuss your business need, process, timelines and desired operational support.</p></div>
-<div class="step"><b>STEP 02</b><h3>Define scope</h3><p>Agree deliverables, responsibilities, communication channels and boundaries.</p></div>
-<div class="step"><b>STEP 03</b><h3>Coordinate</h3><p>Organise information, track milestones and work with your designated stakeholders.</p></div>
-<div class="step"><b>STEP 04</b><h3>Report & refine</h3><p>Provide status visibility, flag process gaps and support continuous improvement.</p></div>
-</div><div style="height:22px"></div><div class="notice"><strong>Professional scope:</strong> I provide operational, administrative and process-coordination support. I am not a lawyer or licensed immigration representative, and I do not provide legal opinions, determine eligibility, represent clients before government authorities or replace advice from qualified immigration counsel. Legal strategy and filings should remain with appropriately authorised counsel or representatives. Any independent engagement is subject to applicable law, confidentiality obligations, employer policies and conflict-of-interest requirements.</div></div></section>
-
-<section class="contact" id="contact"><div class="wrap contact-grid"><div class="section-head" style="margin:0"><div class="kicker">Let’s connect</div><h2>Need structured support for your mobility operations?</h2><p>Share a little about your organisation, the process you’re working on and the type of operational support you need.</p></div><div class="actions"><a class="btn primary" href="mailto:amalhariofficial@gmail.com?subject=Global%20Mobility%20Consulting%20Enquiry">Email me&nbsp; ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/amalhareendran" target="_blank" rel="noopener">LinkedIn&nbsp; ↗</a></div></div></section>
-</main>
-<footer><div class="wrap footer-row"><span>© <span id="year">2026</span> Amal Hareendran. All rights reserved.</span><span><a href="tel:+918157091338">+91 81570 91338</a> · <a href="mailto:amalhariofficial@gmail.com">amalhariofficial@gmail.com</a></span></div></footer>
-</body>
-</html>
+  </div>
+</section>
